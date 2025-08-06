@@ -1,4 +1,5 @@
 from django.urls import path
+from drf_spectacular.views import SpectacularSwaggerView, SpectacularAPIView
 
 from characters.views import get_random_character_view, CharacterListView
 
