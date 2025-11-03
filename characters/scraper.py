@@ -33,7 +33,7 @@ def save_characters(characters: list[Character]) -> None:
         try:
             character.save()
         except IntegrityError:
-            print(f"Character with `api_id` {character.api_id} already exist in db")
+            print(f"Character with `api_id` {character.api_id} already exist in DB!")
 
 
 def sync_characters_with_api() -> None:
